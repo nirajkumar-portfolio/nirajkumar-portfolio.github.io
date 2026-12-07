@@ -17,8 +17,7 @@ assets/img/                 Images, favicon, link preview image
 ```
 
 ## Change the LinkedIn link
-Open `assets/js/main.js` and edit `www.linkedin.com/in/
-niraj-thakur1
+Open `assets/js/main.js` and edit `LINKEDIN_URL'
 Vanity URL name
 ` on line 2. It updates every page.
 
