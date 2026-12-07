@@ -1,5 +1,5 @@
 /* ===== Edit this one line to change your LinkedIn link on every page ===== */
-var LINKEDIN_URL = "https://www.linkedin.com/in/REPLACE-WITH-YOUR-ID/";
+var LINKEDIN_URL = "https://www.linkedin.com/in/niraj-thakur1/";
 /* ======================================================================== */
 
 (function () {
