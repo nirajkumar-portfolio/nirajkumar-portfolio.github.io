@@ -17,7 +17,10 @@ assets/img/                 Images, favicon, link preview image
 ```
 
 ## Change the LinkedIn link
-Open `assets/js/main.js` and edit `LINKEDIN_URL` on line 2. It updates every page.
+Open `assets/js/main.js` and edit `www.linkedin.com/in/
+niraj-thakur1
+Vanity URL name
+` on line 2. It updates every page.
 
 ## Add a new skill section later (for example Growth)
 1. Make a new folder, e.g. `growth/`, by copying `product-marketing/index.html` into it.
